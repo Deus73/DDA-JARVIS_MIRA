@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "nl.dda.jarvis",
-  "versionCode": 15,
-  "versionName": "1.8.1",
+  "versionCode": 16,
+  "versionName": "1.8.2",
   "size": 131805,
-  "sha256": "f6ca6dba5d2c5c52ed98df88f54f8b0664aedd61f413de243ebc8b078ca9116b",
-  "apkUrl": "DDA-JARVIS-Android-v1.8.1.apk",
-  "notes": "Automatische lokale Ollama-configuratie, engineherkenning en modelkeuze."
+  "sha256": "968d12186d71949d72e9817544802c78bf74c08b6138cfb997387730ce93b619",
+  "apkUrl": "DDA-JARVIS-Android-v1.8.2.apk",
+  "notes": "Grote vaste downloadmeter met zichtbaar percentage, MB en verificatiestatus."
 }
