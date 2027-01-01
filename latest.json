@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "nl.dda.jarvis",
-  "versionCode": 11,
-  "versionName": "1.7.1",
+  "versionCode": 12,
+  "versionName": "1.7.2",
   "size": 123613,
-  "sha256": "cb19c6cdc2e1a1e5bdab012f1c8364a28ea810939d76c3e8e9f9e4651ebf8d9a",
-  "apkUrl": "DDA-JARVIS-Android-v1.7.1.apk",
-  "notes": "GitHub-updatekanaal DDA-JARVIS_MIRA geactiveerd; eerder tijdelijk updateadres wordt gemigreerd."
+  "sha256": "e576c710821fc6585b0d2357fa7cd478a2d34eeee4873680151c8bdcc714fdef",
+  "apkUrl": "DDA-JARVIS-Android-v1.7.2.apk",
+  "notes": "Update-instellingen vereenvoudigd; vaste interne updateverbinding."
 }
