@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "nl.dda.jarvis",
-  "versionCode": 12,
-  "versionName": "1.7.2",
+  "versionCode": 13,
+  "versionName": "1.7.3",
   "size": 123613,
-  "sha256": "e576c710821fc6585b0d2357fa7cd478a2d34eeee4873680151c8bdcc714fdef",
-  "apkUrl": "DDA-JARVIS-Android-v1.7.2.apk",
-  "notes": "Update-instellingen vereenvoudigd; vaste interne updateverbinding."
+  "sha256": "c143fd3e7615cad5920fe6ad357e5a49290b70c40036a57213ea133cb990dc24",
+  "apkUrl": "DDA-JARVIS-Android-v1.7.3.apk",
+  "notes": "VIP-knop in instellingen; lokale versleutelde profielen."
 }
