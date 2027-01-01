@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "nl.dda.jarvis",
-  "versionCode": 17,
-  "versionName": "1.9.0",
-  "size": 152155,
-  "sha256": "40319aa4d40abd0ee5e5c205ef466963d66f35db952c15c60fa3eacc76bef191",
-  "apkUrl": "DDA-JARVIS-Android-v1.9.0.apk",
-  "notes": "Appbediening, lokale SMS/WhatsApp/Gmail-meldingen, antwoordacties, Termux-console en experimentele native ESP32-S3 USB-flasher."
+  "versionCode": 18,
+  "versionName": "1.9.1",
+  "size": 156251,
+  "sha256": "695122aee5a1e74462fa4cb3f7dc5a55b00220d9b7386fbd7a1c7a1e12d0d3eb",
+  "apkUrl": "DDA-JARVIS-Android-v1.9.1.apk",
+  "notes": "GhostESP N16R8 profiel: officiële stabiele release downloaden, ZIP/SHA-256 valideren, vaste voortgang, USB-flash na bevestiging (experimenteel)."
 }
