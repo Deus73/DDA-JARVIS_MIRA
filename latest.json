@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "nl.dda.jarvis",
-  "versionCode": 13,
-  "versionName": "1.7.3",
-  "size": 123613,
-  "sha256": "c143fd3e7615cad5920fe6ad357e5a49290b70c40036a57213ea133cb990dc24",
-  "apkUrl": "DDA-JARVIS-Android-v1.7.3.apk",
-  "notes": "VIP-knop in instellingen; lokale versleutelde profielen."
+  "versionCode": 14,
+  "versionName": "1.8.0",
+  "size": 131805,
+  "sha256": "01e74cc613b4b9d1dffe8b40adeed4739897a81d3bf9c83709217014a0596547",
+  "apkUrl": "DDA-JARVIS-Android-v1.8.0.apk",
+  "notes": "12 lokale AI-modellen, downloadvoortgang, Termux-console, opdrachtresultaten en toestemmingsherstel."
 }
