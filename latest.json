@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "nl.dda.jarvis",
-  "versionCode": 14,
-  "versionName": "1.8.0",
+  "versionCode": 15,
+  "versionName": "1.8.1",
   "size": 131805,
-  "sha256": "01e74cc613b4b9d1dffe8b40adeed4739897a81d3bf9c83709217014a0596547",
-  "apkUrl": "DDA-JARVIS-Android-v1.8.0.apk",
-  "notes": "12 lokale AI-modellen, downloadvoortgang, Termux-console, opdrachtresultaten en toestemmingsherstel."
+  "sha256": "f6ca6dba5d2c5c52ed98df88f54f8b0664aedd61f413de243ebc8b078ca9116b",
+  "apkUrl": "DDA-JARVIS-Android-v1.8.1.apk",
+  "notes": "Automatische lokale Ollama-configuratie, engineherkenning en modelkeuze."
 }
